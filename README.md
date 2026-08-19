@@ -1,11 +1,19 @@
-/*
-Projeto: Movers Art Simulation
-Descrição: Este código cria uma simulação artística usando física de atração gravitacional.
-Os "movers" são partículas que se deslocam pelo espaço, deixando trilhas coloridas
-conforme são atraídas por um ponto invisível (o attractor). O resultado é uma obra
-de arte dinâmica e gerada por movimento.
-*/
+# Projeto: Movers Art Simulation
 
+Este projeto faz parte do curso de **Simulações Naturais na Khan Academy**.  
+Ele simula partículas ("movers") que se deslocam pelo espaço, atraídas por um ponto invisível (o attractor).  
+Cada mover deixa uma trilha colorida, criando uma obra de arte dinâmica e generativa.  
+
+## Conceitos aplicados
+- **Vetores (`PVector`)** para posição, velocidade e aceleração.  
+- **Força de atração gravitacional** calculada entre o attractor e os movers.  
+- **Ocultação do attractor** para dar mistério à simulação.  
+- **Remoção do background** para permitir que os movers deixem trilhas.  
+- **Cores aleatórias** atribuídas a cada mover para criar efeitos artísticos.  
+
+## Código completo
+
+```javascript
 var Attractor = function() {
     this.position = new PVector(width/2, height/2);
     this.mass = 20;
